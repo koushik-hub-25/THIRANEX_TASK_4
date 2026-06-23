@@ -1,0 +1,169 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+
+    transition:0.8s ease;
+
+    background:linear-gradient(135deg,#74ebd5,#ACB6E5);
+}
+
+/* GLASS CONTAINER */
+.container{
+    width:100%;
+    max-width:600px;
+    padding:25px;
+
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(18px);
+
+    border-radius:20px;
+    color:white;
+
+    box-shadow:0 10px 40px rgba(0,0,0,0.2);
+}
+
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+#themeToggle{
+    border:none;
+    padding:8px 12px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+/* DATE TIME */
+#datetime{
+    text-align:center;
+    margin:10px 0;
+    font-size:14px;
+}
+
+/* SEARCH */
+.search-box{
+    display:flex;
+    gap:10px;
+    margin-top:10px;
+}
+
+input{
+    flex:1;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    outline:none;
+}
+
+button{
+    padding:12px 18px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    background:#00c853;
+    color:white;
+}
+
+/* HISTORY */
+#history{
+    margin-top:10px;
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+}
+
+.history-btn{
+    padding:6px 10px;
+    border:none;
+    border-radius:20px;
+    cursor:pointer;
+    background:rgba(255,255,255,0.2);
+    color:white;
+}
+
+/* WEATHER CARD */
+.weather-card{
+    margin-top:20px;
+    text-align:center;
+    padding:20px;
+    border-radius:15px;
+
+    background:rgba(255,255,255,0.12);
+}
+
+.weather-card img{
+    width:100px;
+}
+
+/* ERROR */
+.error{
+    color:#ffeb3b;
+}
+
+/* LOADER */
+.loader{
+    width:50px;
+    height:50px;
+    border:5px solid white;
+    border-top:5px solid transparent;
+    border-radius:50%;
+    margin:auto;
+    animation:spin 1s linear infinite;
+}
+
+@keyframes spin{
+    to{transform:rotate(360deg);}
+}
+
+/* =========================
+   WEATHER THEMES
+========================= */
+
+body.theme-sunny{
+    background:linear-gradient(135deg,#ff9a9e,#fad0c4,#ffd166);
+}
+
+body.theme-rain{
+    background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+}
+
+body.theme-clouds{
+    background:linear-gradient(135deg,#bdc3c7,#2c3e50);
+}
+
+body.theme-snow{
+    background:linear-gradient(135deg,#e6dada,#274046,#ffffff);
+}
+
+body.theme-thunder{
+    background:linear-gradient(135deg,#141e30,#243b55,#000000);
+}
+
+body.theme-mist{
+    background:linear-gradient(135deg,#757f9a,#d7dde8);
+}
+
+body.theme-wind{
+    background:linear-gradient(135deg,#a8ff78,#78ffd6,#ffffff);
+}
+
+body.theme-evening{
+    background:linear-gradient(135deg,#ff7e5f,#feb47b,#7f7fd5);
+}
+
+/* DARK MODE */
+body.dark-mode{
+    filter:brightness(0.85);
+}
